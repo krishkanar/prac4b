@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>~/Images/adrotator1.png</ImageUrl>
+		<NavigateUrl>https://www.libertymutual.com</NavigateUrl>
+		<AlternetText>Liberty MUtual</AlternetText>
+	</Ad>
+	<Ad>
+		<ImageUrl>~/Images/adrotator2.jpg</ImageUrl>
+		<NavigateUrl>http://lenovo.com/</NavigateUrl>
+		<AlternetText>Legion</AlternetText>
+	</Ad>
+	<Ad>
+		<ImageUrl>~/Images/adrotator3.jpg</ImageUrl>
+		<NavigateUrl>https://moodiedavittreport.com/breo-watch-portfolio-comes-to-cannes/</NavigateUrl>
+		<AlternetText>Breo</AlternetText>
+	</Ad>
+</Advertisements>
